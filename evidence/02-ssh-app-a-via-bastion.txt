@@ -1,9 +1,9 @@
-# EWB VPC Peering evidence
-# test      : 02-ssh-app-a-via-bastion
-# run at    : 2026-10-17T09:08:31Z
-# from      : RAJBAIBHAV
-# command   : ssh 10.10.2.10  hostname; hostname -I
+﻿# EWB VPC Peering evidence
+# test       : 02-ssh-app-a-via-bastion
+# run at     : 2026-10-17T09:08:31Z
+# from       : RAJBAIBHAV
+# command    : ssh 10.10.2.10 hostname; hostname -I
 
 ip-10-10-2-10.ap-south-1.compute.internal
-10.10.2.10 
+10.10.2.10
 [ssh exit code: 0]
