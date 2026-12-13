@@ -1,21 +1,21 @@
-# route tables after peering  2026-10-17T12:16:17Z
+﻿# route tables after peering  2026-10-17T12:16:17Z
 # peering: pcx-0132d27205827aad2
 
 ### ewb-rt-a-public = rtb-0e0a730af7cfbfc2a
   subnets: subnet-0de70c3c480ad047c
-  DESTINATION       TARGET                   ORIGIN       STATE
-  10.10.0.0/16      local                    CreateRouteTable active
-  10.20.0.0/16      pcx-0132d27205827aad2    CreateRoute  active
-  0.0.0.0/0         igw-0169b40008fdaae98    CreateRoute  active
+  DESTINATION       TARGET                   ORIGIN            STATE
+  10.10.0.0/16      local                    CreateRouteTable  active
+  10.20.0.0/16      pcx-0132d27205827aad2    CreateRoute       active
+  0.0.0.0/0         igw-0169b40008fdaae98    CreateRoute       active
 
 ### ewb-rt-a-private = rtb-0bd505c2786b703ab
   subnets: subnet-07f7ab785fb0c31da
-  DESTINATION       TARGET                   ORIGIN       STATE
-  10.10.0.0/16      local                    CreateRouteTable active
-  10.20.0.0/16      pcx-0132d27205827aad2    CreateRoute  active
+  DESTINATION       TARGET                   ORIGIN            STATE
+  10.10.0.0/16      local                    CreateRouteTable  active
+  10.20.0.0/16      pcx-0132d27205827aad2    CreateRoute       active
 
 ### ewb-rt-b-private = rtb-0e1cc69e534cb466f
   subnets: subnet-07407c3c1c2d1763f
-  DESTINATION       TARGET                   ORIGIN       STATE
-  10.10.0.0/16      pcx-0132d27205827aad2    CreateRoute  active
-  10.20.0.0/16      local                    CreateRouteTable active
+  DESTINATION       TARGET                   ORIGIN            STATE
+  10.10.0.0/16      pcx-0132d27205827aad2    CreateRoute       active
+  10.20.0.0/16      local                    CreateRouteTable  active
