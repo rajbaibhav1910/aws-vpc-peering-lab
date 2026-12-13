@@ -3,7 +3,7 @@
   ewb-bastion    i-0f9bbae63560aaff9    private=10.10.1.10    public=13.126.70.86 running
   ewb-app-b      i-097b484f23a762579    private=10.20.1.10    public=(none)     running
 
-# security group inbound rules
+# Security Group Inbound Rules
 
 ### ewb-sg-bastion = sg-0a6467b762464b32f (inbound only)
   PORT         PROTOCOL     SOURCE
@@ -12,9 +12,9 @@
 ### ewb-sg-app-a = sg-0b9037ae2a5b95caa (inbound only)
   PORT         PROTOCOL     SOURCE
   22           tcp          10.10.1.10/32
-  type 8/code 0 icmp         10.20.1.10/32   # echo request (ping)
+  type 8/code 0 icmp         10.20.1.10/32    # echo request (ping)
 
 ### ewb-sg-app-b = sg-00fa26a69eb0b9db5 (inbound only)
   PORT         PROTOCOL     SOURCE
   22           tcp          10.10.1.10/32
-  type 8/code 0 icmp         10.10.2.10/32   # echo request (ping)
+  type 8/code 0 icmp         10.10.2.10/32    # echo request (ping)
